@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ica Guarulhos</title>
+  <link rel="stylesheet" href="/static/minister.css">
+</head>
+<body>
+  <!-- Coluna esquerda com slideshow -->
+  <div class="left">
+    <div class="slideshow">
+      <img src="/img/img01.jpg" alt="Imagem 1">
+      <img src="/img/img02.jpg" alt="Imagem 2">
+      <img src="/img/img03.jpg" alt="Imagem 3">
+      <img src="/img/img04.jpg" alt="Imagem 4">
+    </div>
+  </div>
+  
+
+  <!-- Coluna direita -->
+  <div class="right">
+<div class="content">
+  <p>Escolha sua igreja local e acesse todo o conteúdo.</p>
+  <div class="custom-select-wrapper">
+  <div class="custom-select">
+    <div class="custom-select-trigger">Encontre sua igreja</div>
+    <div class="custom-options">
+      <span class="custom-option" data-value="ica_gru.html">
+        Ica Guarulhos - São Paulo
+      </span>
+      <span class="custom-option" data-value="https://www.instagram.com/icaniteroi">
+        Ica Niterói - Rio de Janeiro
+      </span>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  const trigger = document.querySelector('.custom-select-trigger');
+const options = document.querySelector('.custom-options');
+const optionItems = document.querySelectorAll('.custom-option');
+
+// abre/fecha o menu
+trigger.addEventListener('click', () => {
+  options.style.display = options.style.display === 'flex' ? 'none' : 'flex';
+});
+
+// ação ao escolher opção
+optionItems.forEach(option => {
+  option.addEventListener('click', () => {
+    const url = option.getAttribute('data-value');
+    trigger.textContent = option.textContent; // atualiza texto
+    options.style.display = 'none'; // fecha menu
+    if (url) {
+      window.location.href = url; // redireciona
+    }
+  });
+});
+
+</script>
+
+</body>
+</html>

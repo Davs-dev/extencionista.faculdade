@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membros Cadastrados</title>
+  <link rel="stylesheet" href="/static/membresia.css">
+</head>
+<body>
+    
+  <h1 class="titulo-membros">Membros Cadastrados</h1>
+  <div class="membros-lista">
+
+    <div class="card_m">
+      <h2>David Silva</h2>
+      <p>Idade: 28</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Sim</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>Larissa</h2>
+      <p>Idade: 25</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Sim</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>João Pereira</h2>
+      <p>Idade: 30</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Não</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>Ana Costa</h2>
+      <p>Idade: 22</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Não</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>Marcos Lima</h2>
+      <p>Idade: 35</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Sim</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>Fernanda Alves</h2>
+      <p>Idade: 27</p>
+      <p>Batizado: Não</p>
+      <p>Casado(a): Não</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+    <div class="card_m">
+      <h2>Carlos Mendes</h2>
+      <p>Idade: 40</p>
+      <p>Batizado: Sim</p>
+      <p>Casado(a): Sim</p>
+      <p>Whatsapp: 11 9xxx-xxxx</p>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Coluna 1 -->
+      <div class="footer-col">
+       <a href="/templates/minister.html"> <img src="/icons/logo_icon_120x120.png" alt="Logo Igreja" class="footer-logo"></a>
+      </div>
+
+      <!-- Coluna 2 -->
+      <div class="footer-col">
+        <ul>
+          <li><a href="#">Palavras</a></li>
+          <li><a href="https://instagram.com/ica.guarulhos">Notícias</a></li>
+          <li><a href="#">Leituras</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3 -->
+      <div class="footer-col">
+        <ul>
+          <li><a href="http://www.youtube.com/@IcaGuarulhos">Ao vivo</a></li>
+          <li><a href="https://instagram.com/ica.guarulhos">Eventos</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 4 -->
+      <div class="footer-col">
+        <ul>
+          <li><a href="#">Contribua</a></li>
+          <li><a href="https://wa.me/5511957134346">Fale conosco</a></li>
+          <li><a href="https://maps.app.goo.gl/MJiLZdAwioZ7eaG77">Onde nos encontrar</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 5 -->
+      <div class="footer-col">
+        <h4>Igreja Cristã da Aliança</h4>
+        <p>Rua Leandra Dellafina Damiani, 153 - Jardim Bom Clima, <br> Guarulhos - SP, 07122-180</p>
+        <p><strong>Telefone:</strong> +55 (11) 93948-6711</p>
+
+        <div class="social-links">
+          <a href="https://share.google/2tsFKLX3VPoGNZKuQ"><img src="/icons/icons_goo_B.png" alt="Google"></a>
+          <a href="https://instagram.com/ica.guarulhos"><img src="/icons/icons-insta_B.png" alt="Instagram"></a>
+          <a href="http://www.youtube.com/@IcaGuarulhos"><img src="/icons/icons-youtu_B.png" alt="YouTube"></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    function typeWriter(element, text, delay = 100) {
+  let i = 0;
+  let cursor = document.createElement("span");
+  cursor.classList.add("cursor");
+  element.textContent = "";
+  element.appendChild(cursor);
+
+  function typing() {
+    if (i < text.length) {
+      cursor.insertAdjacentText("beforebegin", text.charAt(i));
+      i++;
+      setTimeout(typing, delay);
+    } else {
+      // mantém o cursor piscando no final
+    }
+  }
+
+  typing();
+}
+
+// Inicialização quando a página carregar
+window.addEventListener("DOMContentLoaded", () => {
+  const titulo = document.querySelector(".titulo-membros");
+  typeWriter(titulo, "Membros Cadastrados", 90);
+});
+
+  </script>
+</body>
+</html>
